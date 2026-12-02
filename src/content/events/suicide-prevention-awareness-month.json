@@ -1,0 +1,27 @@
+{
+  "slug": "suicide-prevention-awareness-month",
+  "name": "Suicide Prevention Awareness Month",
+  "type": "month",
+  "recognition": "organization",
+  "organizer": "SAMHSA and national partners",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 9,
+    "wholeMonth": true
+  },
+  "summary": "September is a time to share suicide prevention information and resources in the United States. SAMHSA publishes a digital toolkit for the month.",
+  "whyObserved": "SAMHSA publishes a digital toolkit for the month. We have not confirmed the origin year or any statutory basis, so none are stated. If you or someone you know is in crisis, call or text 988.",
+  "activities": [
+    "Learn the warning signs and how to respond",
+    "Share 988 information in your community",
+    "Use safe, non-sensational language when talking about suicide"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "ways-to-reduce-mental-health-stigma",
+    "mental-health-awareness-activities"
+  ],
+  "sources": [],
+  "dateNeedsVerification": true,
+  "status": "published"
+}

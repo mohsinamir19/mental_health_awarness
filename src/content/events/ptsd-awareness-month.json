@@ -1,0 +1,33 @@
+{
+  "slug": "ptsd-awareness-month",
+  "name": "PTSD Awareness Month",
+  "type": "month",
+  "recognition": "organization",
+  "organizer": "VA National Center for PTSD",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 6,
+    "wholeMonth": true
+  },
+  "summary": "June is PTSD Awareness Month, promoted by the US Department of Veterans Affairs' National Center for PTSD to share information on post-traumatic stress.",
+  "whyObserved": "The VA National Center for PTSD uses the month to share information about post-traumatic stress and treatment. We did not confirm a statutory designation, so none is stated.",
+  "activities": [
+    "Learn what PTSD is and how it is treated",
+    "Share VA and community resources",
+    "Encourage screening and support-seeking"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "what-is-mental-health",
+    "ways-to-reduce-mental-health-stigma"
+  ],
+  "sources": [
+    {
+      "title": "PTSD Awareness",
+      "url": "https://www.ptsd.va.gov/understand/awareness/index.asp",
+      "publisher": "VA National Center for PTSD",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "mental-health-awareness-month",
+  "name": "Mental Health Awareness Month",
+  "type": "month",
+  "recognition": "organization",
+  "organizer": "Mental Health America",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 5,
+    "wholeMonth": true
+  },
+  "summary": "All of May is Mental Health Awareness Month in the United States, led by Mental Health America (MHA), which reports it has run since 1949.",
+  "whyObserved": "MHA reports that the observance has run since 1949. It is used to raise awareness, reduce stigma and point people to support. It is led by a nonprofit; the federal government has marked it in some years but not on a guaranteed annual basis.",
+  "activities": [
+    "Share accurate information from trusted sources",
+    "Host a conversation or lunch-and-learn",
+    "Check in with a friend or coworker",
+    "Learn where to find local support"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness-month",
+    "mental-health-awareness",
+    "mental-health-awareness-activities",
+    "workplace-mental-health-awareness"
+  ],
+  "sources": [
+    {
+      "title": "Mental Health Awareness Month",
+      "url": "https://mhanational.org/mental-health-month/",
+      "publisher": "Mental Health America",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "minority-mental-health-awareness-month",
+  "name": "Bebe Moore Campbell National Minority Mental Health Awareness Month",
+  "shortName": "Minority Mental Health Awareness Month",
+  "type": "month",
+  "recognition": "organization",
+  "organizer": "NAMI, Mental Health America and partners",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 7,
+    "wholeMonth": true
+  },
+  "summary": "July highlights mental health experiences and barriers to care in communities of color and other underserved communities.",
+  "whyObserved": "It was first recognized in 2008 through a US House of Representatives concurrent resolution (H.Con.Res. 134, 110th Congress), a statement of Congress rather than a law. It is carried forward by advocacy organizations. Named for author and advocate Bebe Moore Campbell.",
+  "activities": [
+    "Learn about barriers to culturally responsive care",
+    "Amplify voices from affected communities",
+    "Share multilingual or community-based resources"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "ways-to-reduce-mental-health-stigma",
+    "mental-health-myths-and-facts"
+  ],
+  "sources": [
+    {
+      "title": "H.Con.Res.134, 110th Congress",
+      "url": "https://www.congress.gov/bill/110th-congress/house-concurrent-resolution/134/text",
+      "publisher": "Congress.gov",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

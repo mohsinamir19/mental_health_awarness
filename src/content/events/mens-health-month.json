@@ -1,0 +1,27 @@
+{
+  "slug": "mens-health-month",
+  "name": "Men's Health Month",
+  "type": "month",
+  "recognition": "organization",
+  "organizer": "Men's Health Network",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 6,
+    "wholeMonth": true
+  },
+  "summary": "June is observed as Men's Health Month, with a focus on the health of men and boys, including mental health, led by Men's Health Network.",
+  "whyObserved": "Advocacy groups such as Men's Health Network use June to encourage men to seek care and talk about health, including emotional wellbeing. We have not confirmed the legal or historical details of the designation, so none are stated here.",
+  "activities": [
+    "Encourage a friend to book a check-up",
+    "Start a conversation about stress and mood",
+    "Share information on where to find support"
+  ],
+  "relatedArticleSlugs": [
+    "mens-mental-health-awareness-month",
+    "ways-to-reduce-mental-health-stigma",
+    "what-is-mental-health"
+  ],
+  "sources": [],
+  "dateNeedsVerification": true,
+  "status": "published"
+}

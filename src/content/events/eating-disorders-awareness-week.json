@@ -1,0 +1,30 @@
+{
+  "slug": "eating-disorders-awareness-week",
+  "name": "Eating Disorders Awareness Week",
+  "type": "week",
+  "recognition": "organization",
+  "organizer": "National Eating Disorders Association (NEDA)",
+  "startDate": "2027-02-22",
+  "endDate": "2027-02-28",
+  "summary": "A week in late February focused on eating disorders, their warning signs and where to find help, organized by NEDA. 2027 dates: February 22 to 28.",
+  "whyObserved": "NEDA organizes the week to raise awareness and reduce stigma. The 2027 dates (February 22 to 28) are from NEDA's page; the origin year was not confirmed.",
+  "activities": [
+    "Learn about warning signs and myths",
+    "Share support resources",
+    "Use weight-neutral, respectful language"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "mental-health-myths-and-facts",
+    "ways-to-reduce-mental-health-stigma"
+  ],
+  "sources": [
+    {
+      "title": "Eating Disorders Awareness Week",
+      "url": "https://www.nationaleatingdisorders.org/nedaw/",
+      "publisher": "NEDA",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

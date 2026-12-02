@@ -1,0 +1,32 @@
+{
+  "slug": "ptsd-screening-day",
+  "name": "PTSD Screening Day (formerly PTSD Awareness Day)",
+  "type": "day",
+  "recognition": "organization",
+  "organizer": "VA National Center for PTSD",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 6,
+    "day": 27
+  },
+  "summary": "June 27, promoted by the VA National Center for PTSD as a day to encourage PTSD screening. It was previously called PTSD Awareness Day.",
+  "whyObserved": "The VA National Center for PTSD designated the day (a 2015 VA release marked its fourth consecutive year) and now promotes it as National PTSD Screening Day. Check the VA before using either name in your own materials.",
+  "activities": [
+    "Learn about screening options",
+    "Share VA resources",
+    "Start a conversation with someone who may be struggling"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "what-is-mental-health"
+  ],
+  "sources": [
+    {
+      "title": "PTSD Screening Day",
+      "url": "https://www.ptsd.va.gov/understand/awareness/screening_day.asp",
+      "publisher": "VA National Center for PTSD",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "mental-health-awareness-week-uk",
+  "name": "Mental Health Awareness Week (United Kingdom)",
+  "type": "week",
+  "recognition": "organization",
+  "organizer": "Mental Health Foundation",
+  "startDate": "2027-05-10",
+  "endDate": "2027-05-16",
+  "summary": "A UK observance run by the Mental Health Foundation. It is not a US observance; it is listed here because many awareness resources reference it.",
+  "whyObserved": "The Mental Health Foundation uses the week to focus public attention on a yearly theme about mental health. The 2027 dates come from the organizer's page; the 2027 theme was not confirmed.",
+  "activities": [
+    "Read the organizer's yearly theme materials",
+    "Share information with colleagues or classmates",
+    "Take part in a local or online event"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "mental-health-awareness-activities"
+  ],
+  "sources": [
+    {
+      "title": "Mental Health Awareness Week",
+      "url": "https://www.mentalhealth.org.uk/our-work/public-engagement/mental-health-awareness-week",
+      "publisher": "Mental Health Foundation",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

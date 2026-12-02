@@ -1,0 +1,37 @@
+{
+  "slug": "mental-illness-awareness-week",
+  "name": "Mental Illness Awareness Week",
+  "type": "week",
+  "recognition": "organization",
+  "organizer": "National Alliance on Mental Illness (NAMI)",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 10,
+    "weekday": 0,
+    "nth": 1,
+    "durationDays": 7
+  },
+  "summary": "The first full week of October (Sunday to Saturday), led by NAMI to fight stigma and share information. In 2027 that is October 3 to 9 (calculated).",
+  "whyObserved": "NAMI says Congress recognized the week in 1990 and uses it to fight stigma and share information. NAMI had not published 2027 dates when we checked, so the 2027 dates are our calculation from the first-full-week rule.",
+  "activities": [
+    "Share personal or community stories where people choose to tell them",
+    "Host an information table or discussion",
+    "Learn about local NAMI programs"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "ways-to-reduce-mental-health-stigma",
+    "mental-health-myths-and-facts",
+    "mental-health-awareness-activities"
+  ],
+  "sources": [
+    {
+      "title": "Mental Illness Awareness Week",
+      "url": "https://www.nami.org/get-involved/awareness-events/mental-illness-awareness-week",
+      "publisher": "NAMI",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "dateNeedsVerification": true,
+  "status": "published"
+}

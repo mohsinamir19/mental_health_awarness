@@ -1,0 +1,23 @@
+{
+  "slug": "international-mens-health-week",
+  "name": "International Men's Health Week",
+  "type": "week",
+  "recognition": "organization",
+  "organizer": "Men's Health Network",
+  "startDate": "2027-06-14",
+  "endDate": "2027-06-20",
+  "summary": "The week ending on Father's Day, led by Men's Health Network to highlight men's health and mental health. June 14 to 20, 2027 (calculated).",
+  "whyObserved": "Organizers use the week to highlight men's health, including mental health. The rule (week ending on Father's Day, the third Sunday of June) comes from the organizer; the 2027 dates are our calculation.",
+  "activities": [
+    "Check in with the men in your life",
+    "Share a local health or support resource",
+    "Hold a short discussion at work or in a community group"
+  ],
+  "relatedArticleSlugs": [
+    "mens-mental-health-awareness-month",
+    "ways-to-reduce-mental-health-stigma"
+  ],
+  "sources": [],
+  "dateNeedsVerification": true,
+  "status": "published"
+}

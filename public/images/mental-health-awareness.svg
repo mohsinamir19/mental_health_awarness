@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A low sun over layered hills with a young sprig in the foreground">
+  <rect width="1200" height="630" fill="#e3eeec"/>
+  <g fill="none" stroke="#1d5c63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="820" cy="250" r="84" fill="#e9a66b" stroke="none"/>
+    <circle cx="820" cy="250" r="108" stroke-opacity="0.35"/>
+    <circle cx="820" cy="250" r="134" stroke-opacity="0.18"/>
+    <path d="M0 360 C150 320 260 332 380 356 S640 390 780 352 S1040 300 1200 336" stroke-opacity="0.45"/>
+    <path d="M0 410 C170 372 320 396 470 418 S750 440 900 400 S1100 366 1200 384" stroke-opacity="0.6"/>
+    <path d="M0 462 C190 432 350 456 520 478 S840 494 980 454 S1130 436 1200 442" stroke-opacity="0.8"/>
+    <path d="M0 516 C210 492 390 512 590 534 S930 542 1200 506"/>
+    <path d="M0 566 C260 548 520 568 740 580 S1080 574 1200 562" stroke-opacity="0.55"/>
+    <path d="M0 604 C280 592 540 606 760 612 S1080 608 1200 600" stroke-opacity="0.35"/>
+    <g>
+      <path d="M260 520 C258 450 262 390 284 330"/>
+      <path d="M262 476 C232 466 212 442 208 414 C240 418 260 440 262 476 Z"/>
+      <path d="M268 432 C300 424 320 400 324 372 C292 376 270 396 268 432 Z"/>
+      <path d="M276 374 C256 364 244 344 244 322 C266 326 278 346 276 374 Z"/>
+      <path d="M284 330 C286 306 298 290 316 284 C318 306 308 322 284 330 Z"/>
+    </g>
+    <path d="M110 130 h70 M138 156 h48 M960 96 h60 M120 210 h40" stroke-opacity="0.3"/>
+  </g>
+</svg>

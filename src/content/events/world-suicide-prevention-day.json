@@ -1,0 +1,38 @@
+{
+  "slug": "world-suicide-prevention-day",
+  "name": "World Suicide Prevention Day",
+  "type": "day",
+  "recognition": "international",
+  "organizer": "International Association for Suicide Prevention (IASP), with WHO",
+  "recurrence": {
+    "frequency": "yearly",
+    "month": 9,
+    "day": 10
+  },
+  "summary": "Observed every year on September 10 to raise awareness that suicide can be prevented. Organized by IASP, with WHO as co-sponsor.",
+  "whyObserved": "First held on 10 September 2003 and annual since 2004, organized by IASP with the World Health Organization as co-sponsor. WHO's 2024 to 2026 theme was 'Changing the Narrative on Suicide'; a 2027 theme was not found.",
+  "activities": [
+    "Light a candle in remembrance",
+    "Share crisis resources such as 988",
+    "Check in with someone you have not heard from"
+  ],
+  "relatedArticleSlugs": [
+    "mental-health-awareness",
+    "ways-to-reduce-mental-health-stigma"
+  ],
+  "sources": [
+    {
+      "title": "About World Suicide Prevention Day",
+      "url": "https://www.iasp.info/wspd/about/",
+      "publisher": "IASP",
+      "verifiedDate": "2026-12-03"
+    },
+    {
+      "title": "World Suicide Prevention Day",
+      "url": "https://www.who.int/campaigns/world-suicide-prevention-day",
+      "publisher": "WHO",
+      "verifiedDate": "2026-12-03"
+    }
+  ],
+  "status": "published"
+}

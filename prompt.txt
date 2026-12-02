@@ -1,0 +1,1518 @@
+# PROJECT MASTER PROMPT: MENTAL HEALTH AWARENESS INFORMATION PLATFORM
+
+## 1. Project Overview
+
+Build a professional, modern, SEO-focused Mental Health Awareness Information Platform that provides accurate, understandable, educational, and trustworthy information about mental health.
+
+The website must help visitors understand mental health, recognize common mental health challenges, learn about awareness campaigns, reduce stigma, discover ways to support others, and find reliable mental health resources.
+
+This is not a traditional personal blog or a medical diagnosis platform.
+
+It should be a comprehensive educational information hub with multiple content categories, an awareness calendar, educational resources, and well-researched articles.
+
+The primary target audience is people searching from the United States.
+
+The website must be designed around the primary SEO keyword:
+
+**Mental Health Awareness**
+
+Our objective is to build a valuable information destination that can grow organically through search engines.
+
+Do not build everything in one step. Follow the development phases described below in order.
+
+---
+
+# 2. Core Project Goals
+
+The website must achieve the following goals:
+
+1. Provide clear and understandable mental health information.
+2. Publish comprehensive, original, and well-researched educational articles.
+3. Build topical authority around mental health awareness.
+4. Target the United States search audience.
+5. Provide a structured awareness calendar.
+6. Organize information into meaningful categories.
+7. Offer useful educational resources and downloadable materials.
+8. Make it easy for visitors to discover related information.
+9. Follow Google's SEO and helpful content principles.
+10. Maintain a clean, professional, accessible, and responsive interface.
+11. Keep the website lightweight, fast, and technically optimized.
+12. Allow easy content management and future expansion.
+
+---
+
+# 3. Technology Stack
+
+Use the following recommended technology stack:
+
+- Framework: Next.js with React
+- Language: TypeScript
+- Styling: Tailwind CSS
+- Content management: Markdown/MDX-based content system
+- Icons: Lucide React
+- Deployment: Vercel
+- Version control: Git and GitHub
+
+Use Next.js App Router and server-rendered or statically generated pages wherever appropriate.
+
+Do not introduce unnecessary technologies or dependencies.
+
+### Database and Authentication
+
+The initial website does not require:
+
+- User registration
+- Login and authentication
+- User profiles
+- Paid memberships
+- Subscription systems
+- User-generated posts
+- Complex database functionality
+
+Keep the initial platform open and accessible to everyone.
+
+Use a structured content system that allows new articles and resources to be added without rebuilding the entire application.
+
+---
+
+# 4. Website Branding and Design Direction
+
+Create a professional and trustworthy health education brand.
+
+The visual identity should communicate:
+
+- Trust
+- Awareness
+- Calmness
+- Education
+- Compassion
+- Accessibility
+- Professionalism
+
+### Design preferences
+
+Use a clean editorial design with:
+
+- White or very light backgrounds
+- Soft blue and teal accents
+- Subtle neutral colors
+- Clear typography
+- Comfortable reading widths
+- Proper spacing
+- Rounded but restrained interface elements
+- High-quality relevant imagery
+- Consistent icons
+
+Avoid excessive gradients, unnecessary animations, distracting effects, and overly colorful sections.
+
+Do not make the website look like a generic AI-generated template.
+
+### Typography
+
+Use a readable font combination suitable for educational and health-related content.
+
+Maintain:
+- Clear heading hierarchy
+- Comfortable paragraph line height
+- Proper text contrast
+- Readable mobile typography
+- Consistent spacing between sections
+
+### Responsive design
+
+The website must work properly on:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile phones
+
+Mobile usability is a major priority.
+
+---
+
+# 5. Website Architecture and Main Navigation
+
+Create the following main navigation:
+
+1. Home
+2. Mental Health Basics
+3. Awareness Months
+4. Mental Health Conditions
+5. Support & Awareness
+6. Resources
+
+Use dropdown navigation where appropriate, but keep the navigation simple.
+
+Create these main website categories.
+
+## Category 1: Mental Health Basics
+
+Purpose: Explain fundamental mental health concepts in beginner-friendly language.
+
+Suggested topics:
+
+- What Is Mental Health?
+- What Is Mental Health Awareness?
+- Why Is Mental Health Awareness Important?
+- Benefits of Mental Health Awareness
+- Mental Health vs. Mental Illness
+- Common Mental Health Myths and Facts
+- Understanding Mental Well-Being
+- How to Promote Mental Health Awareness
+
+URL structure:
+
+/mental-health-basics/
+
+## Category 2: Mental Health Awareness Months
+
+Purpose: Provide information about recognized mental health awareness months, weeks, days, and campaigns.
+
+Suggested topics:
+
+- Mental Health Awareness Month
+- When Is Mental Health Awareness Month?
+- Why Is May Mental Health Awareness Month?
+- Men's Mental Health Awareness Month
+- Children's Mental Health Awareness
+- Suicide Prevention Awareness Month
+- Mental Illness Awareness Week
+- Other Relevant Mental Health Observances
+
+URL structure:
+
+/awareness-months/
+
+Create individual pages for relevant observances.
+
+Important: Verify dates, official recognition, organizers, and campaign information using reliable sources. Do not incorrectly present unofficial campaigns as federally recognized observances.
+
+## Category 3: Mental Health Conditions
+
+Purpose: Provide educational information about common mental health conditions.
+
+Suggested subcategories:
+
+- Anxiety Disorders
+- Depression
+- ADHD
+- Bipolar Disorder
+- Post-Traumatic Stress Disorder
+- Obsessive-Compulsive Disorder
+- Eating Disorders
+- Stress and Emotional Well-Being
+
+URL structure:
+
+/mental-health-conditions/
+
+Each topic should have its own comprehensive educational page.
+
+Do not diagnose visitors or imply that reading an article can replace professional evaluation.
+
+## Category 4: Support & Awareness
+
+Purpose: Help visitors learn how to support themselves and others.
+
+Suggested topics:
+
+- Mental Health Awareness Activities
+- Mental Health Awareness Ideas for Schools
+- Mental Health Awareness Activities for Adults
+- Workplace Mental Health Awareness
+- How to Support Someone With Mental Health Challenges
+- How to Start a Mental Health Awareness Campaign
+- Mental Health Awareness Posters
+- Mental Health Awareness Social Media Ideas
+- Ways to Reduce Mental Health Stigma
+
+URL structure:
+
+/support-and-awareness/
+
+## Category 5: Mental Health by Audience
+
+Purpose: Cover the different mental health needs and challenges of various age groups and communities.
+
+Suggested topics:
+
+- Men's Mental Health
+- Women's Mental Health
+- Children's Mental Health
+- Teen Mental Health
+- Student Mental Health
+- Workplace Mental Health
+- Mental Health for Older Adults
+
+URL structure:
+
+/mental-health-by-audience/
+
+## Category 6: Mental Health Resources
+
+Purpose: Help visitors find educational and professional support resources.
+
+Suggested topics:
+
+- How to Find a Mental Health Professional
+- Mental Health Resources in the United States
+- Free and Low-Cost Mental Health Resources
+- How to Prepare for a Mental Health Appointment
+- Types of Mental Health Treatment
+- Mental Health Resources for Students
+- Mental Health Resources for Veterans
+
+URL structure:
+
+/resources/
+
+---
+
+# 6. Homepage Structure
+
+Create an informative, attractive, and SEO-optimized homepage.
+
+The homepage must target the primary keyword:
+
+**Mental Health Awareness**
+
+### Section 1: Header
+
+Include:
+
+- Brand logo and website name
+- Main navigation
+- Search icon or search field
+- Mobile navigation menu
+
+Keep the header clean and accessible.
+
+### Section 2: Hero Section
+
+Main H1:
+
+"Mental Health Awareness: Understanding, Supporting, and Promoting Mental Well-Being"
+
+Supporting description:
+
+"Explore clear and reliable mental health information, learn about awareness campaigns, understand common mental health challenges, and discover ways to support yourself and others."
+
+Include two navigation links:
+
+- Explore Mental Health Topics
+- Browse Awareness Calendar
+
+Use relevant, calming, high-quality imagery.
+
+### Section 3: Explore Mental Health Topics
+
+Display the main educational categories using attractive cards.
+
+Each card must contain:
+
+- Relevant image or icon
+- Category name
+- Short description
+- Explore link
+
+### Section 4: Mental Health Awareness Calendar
+
+Introduce the awareness calendar.
+
+Display selected upcoming or current awareness observances.
+
+Each item should include:
+
+- Observance name
+- Date or date range
+- Short explanation
+- Learn More link
+
+Dates must come from verified sources.
+
+### Section 5: Understanding Mental Health
+
+Introduce fundamental concepts.
+
+Feature useful beginner-friendly educational articles.
+
+### Section 6: Common Mental Health Conditions
+
+Feature educational resources about common mental health conditions.
+
+### Section 7: Mental Health Awareness Activities
+
+Show practical ideas for:
+
+- Schools
+- Workplaces
+- Communities
+- Individuals
+- Social media campaigns
+
+### Section 8: Featured Educational Articles
+
+Display recently published and editor-selected articles.
+
+Each article card should include:
+
+- Featured image
+- Category
+- Article title
+- Short description
+- Publication or updated date
+- Read More link
+
+### Section 9: Trusted Mental Health Resources
+
+Introduce reliable educational and support organizations.
+
+### Section 10: Important Support Notice
+
+Include a visible but non-alarming crisis support section.
+
+For US visitors, provide accurate information about the 988 Suicide & Crisis Lifeline.
+
+Clearly explain that the website is educational and does not provide emergency services.
+
+### Section 11: Footer
+
+Include:
+
+- About Us
+- Contact
+- Editorial Policy
+- Medical Review Policy
+- Privacy Policy
+- Terms of Use
+- Medical Disclaimer
+- Sitemap
+- Main content categories
+
+---
+
+# 7. Main Pillar Content Strategy
+
+The primary focus keyword is:
+
+**Mental Health Awareness**
+
+Create one comprehensive pillar article targeting this keyword.
+
+Suggested URL:
+
+/mental-health-awareness/
+
+Suggested SEO title:
+
+Mental Health Awareness: Importance, Benefits & Resources
+
+H1:
+
+Mental Health Awareness: Understanding, Supporting, and Promoting Mental Well-Being
+
+Suggested meta description:
+
+Learn why mental health awareness matters, recognize common mental health challenges, reduce stigma, and discover ways to support mental well-being.
+
+### Pillar article structure
+
+H2: What Is Mental Health Awareness?
+
+H2: Why Is Mental Health Awareness Important?
+
+H2: Understanding Mental Health and Mental Well-Being
+
+H2: Common Mental Health Challenges
+
+H2: Signs Someone May Be Experiencing Mental Health Difficulties
+
+H2: Benefits of Mental Health Awareness
+
+H2: How Mental Health Awareness Helps Reduce Stigma
+
+H2: How to Promote Mental Health Awareness
+
+H2: Mental Health Awareness in Schools
+
+H2: Mental Health Awareness in the Workplace
+
+H2: How to Support Someone With Mental Health Challenges
+
+H2: Mental Health Awareness Month
+
+H2: Mental Health Resources and Professional Support
+
+H2: Frequently Asked Questions
+
+### Content requirements
+
+The pillar article must:
+
+- Be comprehensive and genuinely useful.
+- Explain concepts in simple, natural English.
+- Answer the search intent behind the primary keyword.
+- Include practical examples.
+- Include relevant statistics only when verified.
+- Include references to authoritative health organizations.
+- Link naturally to relevant supporting articles.
+- Avoid unnecessary repetition.
+- Use descriptive H2 and H3 headings.
+- Include an informative introduction and conclusion.
+- Use an appropriate FAQ section.
+- Be original and publication-ready.
+
+Aim for approximately 2,500–3,500 words where the subject warrants that depth.
+
+Do not add unnecessary paragraphs merely to reach a word count.
+
+---
+
+# 8. Content Quality and Editorial Standards
+
+This is a health-related information website. Accuracy and trustworthiness are essential.
+
+Treat health content as high-stakes YMYL content.
+
+### Research sources
+
+Prioritize authoritative organizations, including:
+
+1. National Institute of Mental Health (NIMH)
+   https://www.nimh.nih.gov/
+
+2. Substance Abuse and Mental Health Services Administration (SAMHSA)
+   https://www.samhsa.gov/
+
+3. Centers for Disease Control and Prevention (CDC)
+   https://www.cdc.gov/
+
+4. World Health Organization (WHO)
+   https://www.who.int/
+
+5. National Alliance on Mental Illness (NAMI)
+   https://www.nami.org/
+
+Use other credible sources when necessary.
+
+### Writing standards
+
+Every article must:
+
+- Be written in natural, understandable English.
+- Provide original explanations.
+- Address the actual search intent.
+- Be properly researched.
+- Avoid unsupported medical claims.
+- Avoid fabricated statistics.
+- Avoid invented quotations or references.
+- Avoid keyword stuffing.
+- Avoid repetitive AI-style introductions and conclusions.
+- Include relevant practical information.
+- Use appropriate internal and external links.
+
+Do not copy content from reference websites.
+
+Research should inform the writing, not replace original explanations.
+
+### Medical accuracy
+
+Never:
+
+- Diagnose readers.
+- Promise cures.
+- Recommend stopping prescribed medications.
+- Present general information as personalized treatment.
+- Invent professional credentials.
+- Invent medical reviewers.
+- Use fear-based health messaging.
+
+Include appropriate educational disclaimers.
+
+Where medical review is required, leave a clear editorial review status until a qualified professional has actually reviewed the content.
+
+---
+
+# 9. SEO Strategy
+
+SEO must be considered throughout the development process, not added at the end.
+
+### Primary keyword
+
+Mental Health Awareness
+
+### Related keyword groups
+
+Group 1: General awareness
+
+- Mental health awareness
+- Importance of mental health awareness
+- Why mental health awareness matters
+- Benefits of mental health awareness
+- Mental health education
+
+Group 2: Awareness months
+
+- Mental health awareness month
+- When is mental health awareness month
+- May is mental health awareness month
+- Mental health awareness month 2027
+- Men's mental health awareness month
+
+Group 3: Activities and campaigns
+
+- Mental health awareness activities
+- Mental health awareness ideas
+- Mental health awareness campaigns
+- Mental health awareness posters
+- Workplace mental health awareness
+
+Group 4: Educational information
+
+- Mental health conditions
+- Mental health support
+- Mental health stigma
+- Mental well-being
+- Mental health resources
+
+Use these keywords naturally according to search intent.
+
+Do not create multiple articles targeting nearly identical queries if one comprehensive article can satisfy the intent.
+
+### On-page SEO
+
+Every article must support:
+
+- Unique SEO title
+- Unique meta description
+- One clear H1
+- Logical H2 and H3 hierarchy
+- SEO-friendly URL
+- Descriptive image alt text
+- Relevant internal links
+- Author information
+- Publication date
+- Updated date where applicable
+- Credible external references
+- Canonical URL
+
+### Technical SEO
+
+Implement:
+
+- XML sitemap
+- Robots.txt
+- Canonical tags
+- Open Graph metadata
+- Twitter/X card metadata
+- Breadcrumb navigation
+- Clean URL structure
+- Proper HTTP status codes
+- Indexable content pages
+- Image optimization
+- Responsive layouts
+- Fast page loading
+- No broken internal links
+- Correct pagination where needed
+
+### Structured data
+
+Implement appropriate JSON-LD structured data where eligible:
+
+- Organization
+- WebSite
+- Article
+- BreadcrumbList
+- Person for genuine authors
+- FAQPage only where applicable and compliant with current Google guidelines
+
+Never add fabricated ratings, reviews, authors, credentials, or medical endorsements.
+
+Structured data must accurately represent visible page content.
+
+---
+
+# 10. Individual Article Page Template
+
+Create a reusable and professional article template.
+
+Each article page should include:
+
+1. Breadcrumb navigation.
+2. Category label.
+3. Article H1.
+4. Short introduction.
+5. Author information.
+6. Publication date.
+7. Last updated date.
+8. Featured image.
+9. Table of contents.
+10. Main article content.
+11. Related articles.
+12. Author biography.
+13. Medical review information, only when verified.
+14. References and sources.
+15. Educational disclaimer.
+16. Relevant support resources.
+
+### Table of contents
+
+The table of contents should automatically use the article's H2 headings.
+
+Make it usable on mobile and desktop.
+
+### Reading experience
+
+- Keep article content within a comfortable reading width.
+- Use appropriate paragraph lengths.
+- Use lists and tables when they improve understanding.
+- Avoid unnecessary popups.
+- Avoid intrusive advertisements.
+- Keep the reading experience distraction-free.
+
+---
+
+# 11. Special Feature: Mental Health Awareness Calendar
+
+Build a dedicated awareness calendar.
+
+URL:
+
+/awareness-calendar/
+
+This should be a useful feature, not just a static list of dates.
+
+### Calendar functionality
+
+Include:
+
+- Monthly view
+- List view
+- Awareness month entries
+- Awareness week entries
+- Awareness day entries
+- Search by event name
+- Filter by month
+- Individual event detail pages
+
+Each event should include:
+
+- Event name
+- Start date
+- End date where applicable
+- Short explanation
+- Why it is observed
+- Relevant activities
+- Related educational articles
+- Official information sources
+
+Allow the administrator to add and update events through the content system.
+
+Do not hardcode inaccurate dates.
+
+Clearly distinguish official observances from independent campaigns.
+
+---
+
+# 12. Special Feature: Mental Health Resource Library
+
+Create a dedicated resource library.
+
+URL:
+
+/mental-health-resources/
+
+Include resources such as:
+
+- Educational guides
+- Awareness posters
+- Printable checklists
+- Campaign planning resources
+- Social media awareness materials
+- School awareness resources
+- Workplace awareness resources
+
+### Resource cards
+
+Each resource card should include:
+
+- Resource title
+- Category
+- Short description
+- Preview image where available
+- Download or visit link
+
+Only publish resources that are original, licensed, or otherwise authorized for distribution.
+
+Do not reproduce copyrighted third-party resources without permission.
+
+---
+
+# 13. Search Functionality
+
+Implement a lightweight site-wide search.
+
+Visitors should be able to search for:
+
+- Articles
+- Categories
+- Awareness events
+- Educational resources
+
+Search results should display relevant titles, categories, and short descriptions.
+
+Use an efficient implementation that does not require a database for the initial version.
+
+---
+
+# 14. Content Management System
+
+Use Markdown or MDX for article content.
+
+Create a consistent content structure.
+
+Each article should support metadata such as:
+
+- Title
+- Slug
+- Description
+- Focus keyword
+- Related keywords
+- Category
+- Author
+- Published date
+- Updated date
+- Featured image
+- Image alt text
+- Reading time
+- References
+- Related articles
+- Medical review status
+- Draft or published status
+
+Separate content from UI components.
+
+Make adding a new article straightforward.
+
+Create reusable templates for:
+
+- Standard educational articles
+- Awareness month articles
+- Mental health condition articles
+- Resource pages
+- Calendar event pages
+
+Do not manually duplicate layouts for every article.
+
+---
+
+# 15. Important Website Pages
+
+Create these standalone pages:
+
+- About Us
+- Contact Us
+- Editorial Policy
+- Medical Review Policy
+- Medical Disclaimer
+- Privacy Policy
+- Terms and Conditions
+- Authors and Contributors
+- Corrections Policy
+
+The About page should explain the website's educational purpose.
+
+The Editorial Policy should explain research, source selection, content updates, and correction procedures.
+
+Do not claim that the platform is operated by healthcare professionals unless that is genuinely true.
+
+---
+
+# 16. Website Performance and Accessibility
+
+Performance is a priority.
+
+Implement:
+
+- Optimized images
+- Lazy loading where appropriate
+- Responsive image sizing
+- Minimal JavaScript
+- Server-side rendering or static generation where appropriate
+- Efficient component architecture
+- Font optimization
+- Semantic HTML
+- Accessible navigation
+- Keyboard support
+- Descriptive link labels
+- Accessible forms
+- Proper color contrast
+- Reduced-motion support
+
+Target strong Core Web Vitals and good Lighthouse performance.
+
+Do not sacrifice accessibility for visual effects.
+
+---
+
+# 17. PHASED DEVELOPMENT PLAN
+
+IMPORTANT:
+
+Build this project in phases.
+
+Do not attempt to implement everything at once.
+
+At the beginning of each phase:
+
+1. Review the existing project files.
+2. Understand what has already been implemented.
+3. Identify missing requirements.
+4. Plan the changes.
+5. Implement only the current phase.
+6. Test the implementation.
+7. Report completed work and remaining tasks.
+
+Do not unnecessarily rewrite working code.
+
+Do not move to the next phase until the current phase has been reviewed.
+
+## PHASE 1: Project Planning and Architecture
+
+Tasks:
+
+- Analyze the complete project requirements.
+- Establish the project architecture.
+- Define the folder structure.
+- Define routing.
+- Plan the content system.
+- Plan reusable components.
+- Plan the SEO architecture.
+- Plan the design system.
+- Define the main categories.
+- Define content metadata structures.
+- Define the awareness calendar data model.
+- Define the resource library structure.
+
+Deliverables:
+
+- Project architecture
+- Folder structure
+- Routing plan
+- Content model
+- Component plan
+- SEO implementation plan
+
+Do not start building all pages in this phase.
+
+## PHASE 2: Design System and Homepage
+
+Tasks:
+
+- Establish colors and typography.
+- Create the header.
+- Create navigation.
+- Create mobile navigation.
+- Create footer.
+- Create homepage hero.
+- Create category cards.
+- Create awareness calendar preview.
+- Create featured article sections.
+- Create trusted resource section.
+- Add responsive layouts.
+
+Deliverables:
+
+- Complete homepage
+- Responsive navigation
+- Reusable UI components
+- Consistent design system
+
+Use realistic content and images instead of empty placeholder cards.
+
+## PHASE 3: Main Website Pages and Category Architecture
+
+Tasks:
+
+- Build the Mental Health Basics category.
+- Build Awareness Months category.
+- Build Mental Health Conditions category.
+- Build Support & Awareness category.
+- Build Mental Health by Audience category.
+- Build Resources category.
+- Build reusable category templates.
+- Add breadcrumb navigation.
+- Add related content sections.
+
+Deliverables:
+
+- All main category pages
+- Category navigation
+- Reusable category layouts
+- Responsive page designs
+
+## PHASE 4: Article Management and Pillar Content
+
+Tasks:
+
+- Implement the Markdown/MDX content system.
+- Create reusable article templates.
+- Implement automatic table of contents.
+- Implement author information.
+- Implement publication and update dates.
+- Implement related articles.
+- Implement source references.
+- Implement medical review status.
+- Create the main Mental Health Awareness pillar article.
+- Add the first supporting articles.
+
+The pillar article must follow the complete content strategy described in this prompt.
+
+Do not publish empty or low-quality placeholder articles.
+
+Deliverables:
+
+- Working content system
+- Reusable article template
+- Main pillar article
+- Initial supporting articles
+- Proper internal linking
+
+## PHASE 5: Awareness Calendar
+
+Tasks:
+
+- Build the calendar page.
+- Implement month navigation.
+- Implement list view.
+- Implement event search.
+- Implement event filtering.
+- Create event detail pages.
+- Connect events to related articles.
+- Add verified event information.
+- Make event management content-driven.
+
+Deliverables:
+
+- Functional awareness calendar
+- Event detail pages
+- Search and filtering
+- Mobile-friendly calendar
+
+## PHASE 6: Educational Resource Library
+
+Tasks:
+
+- Build the resource library.
+- Create resource categories.
+- Create reusable resource cards.
+- Implement resource search.
+- Add resource previews.
+- Add authorized downloadable resources.
+- Connect resources to related articles.
+
+Deliverables:
+
+- Functional resource library
+- Resource category pages
+- Download and external resource links
+
+## PHASE 7: Search and SEO Implementation
+
+Tasks:
+
+- Implement site-wide search.
+- Add metadata to every important page.
+- Implement canonical URLs.
+- Implement XML sitemap.
+- Implement robots.txt.
+- Implement structured data.
+- Implement Open Graph metadata.
+- Implement breadcrumbs.
+- Optimize internal linking.
+- Review heading structures.
+- Review image alt text.
+- Check indexability.
+- Check duplicate metadata.
+- Check broken links.
+
+Deliverables:
+
+- Functional search
+- Complete technical SEO
+- Structured data
+- Sitemap and robots configuration
+- SEO-ready pages
+
+## PHASE 8: Content Expansion and Quality Review
+
+Tasks:
+
+- Review the main pillar article.
+- Review supporting articles.
+- Check factual accuracy.
+- Verify external references.
+- Improve incomplete explanations.
+- Check for duplicate search intent.
+- Improve internal linking.
+- Add relevant FAQs.
+- Verify awareness dates.
+- Review US-specific resources.
+- Check medical disclaimers.
+- Ensure every article provides independent value.
+
+Deliverables:
+
+- High-quality content library
+- Reviewed pillar article
+- Supporting topical articles
+- Improved internal linking
+- Content quality report
+
+## PHASE 9: Testing and Optimization
+
+Tasks:
+
+- Test all routes.
+- Test all navigation links.
+- Test search.
+- Test calendar filters.
+- Test resource downloads.
+- Test mobile responsiveness.
+- Test desktop layouts.
+- Check accessibility.
+- Check console errors.
+- Check missing images.
+- Check broken links.
+- Check metadata.
+- Test structured data.
+- Run Lighthouse.
+- Review Core Web Vitals.
+
+Deliverables:
+
+- Tested website
+- Fixed bugs
+- Performance improvements
+- Accessibility improvements
+- SEO technical audit
+
+## PHASE 10: Deployment and Launch Preparation
+
+Tasks:
+
+- Prepare the production build.
+- Check environment variables.
+- Configure Vercel deployment.
+- Prepare GitHub repository.
+- Configure the custom domain when available.
+- Configure HTTPS.
+- Verify sitemap.
+- Verify robots.txt.
+- Prepare Google Search Console.
+- Prepare Google Analytics if desired.
+- Verify canonical domain.
+- Run a final SEO audit.
+
+Deliverables:
+
+- Production-ready website
+- GitHub repository
+- Vercel deployment
+- SEO launch checklist
+- Documentation for future content management
+
+---
+
+# 18. Coding Standards
+
+Follow these development rules:
+
+1. Write clean and maintainable TypeScript.
+2. Use reusable components.
+3. Avoid unnecessary code duplication.
+4. Use semantic HTML.
+5. Keep content separate from UI.
+6. Use descriptive component and file names.
+7. Avoid unnecessary dependencies.
+8. Keep the folder structure organized.
+9. Avoid hardcoding content in multiple components.
+10. Make layouts reusable.
+11. Handle missing images and content gracefully.
+12. Do not introduce unnecessary database requirements.
+13. Do not leave broken buttons or non-functional links.
+14. Do not use fake content to make unfinished pages look complete.
+15. Test all important functionality after implementation.
+
+---
+
+
+# SPECIAL FEATURE: INTERACTIVE MIND & WELLNESS CENTER
+
+## 1. Overview
+
+Create a dedicated interactive section called **Mind & Wellness** within the website.
+
+This section will serve as an engaging activity center where visitors can participate in mental wellness activities, play educational games, explore their emotions, and learn about mental health through interactive experiences.
+
+This must not look like a simple collection of blog articles. It should feel like a dedicated interactive platform inside the main website.
+
+The primary objective is to:
+- Increase user engagement and time spent on the website.
+- Encourage visitors to return regularly.
+- Make mental health education enjoyable and interactive.
+- Provide useful self-reflection activities.
+- Make learning about mental health accessible to everyone.
+
+## 2. Navigation Integration
+
+Add a new main navigation item:
+
+**Mind & Wellness**
+
+Include a dropdown menu with these options:
+
+1. Daily Mood Check-in
+2. Mental Health Quiz
+3. Guided Breathing
+4. Gratitude Journal
+5. Daily Wellness Challenge
+6. Myth vs Fact
+7. Mental Health Word Search
+
+Create a main landing page:
+
+`/mind-and-wellness/`
+
+Each activity must have its own dedicated page and SEO-friendly URL.
+
+## 3. Main Mind & Wellness Landing Page
+
+Design an attractive landing page that introduces all available activities.
+
+Include:
+
+- A welcoming hero section.
+- A short introduction explaining the purpose of the activity center.
+- Attractive activity cards.
+- Relevant illustrations or icons.
+- Short descriptions for each activity.
+- Clear Start Activity buttons.
+- A Daily Featured Activity section.
+- A Daily Wellness Challenge preview.
+- A section encouraging visitors to explore different activities.
+
+The design should feel friendly, modern, interactive, and visually engaging.
+
+Avoid making the page look like a generic dashboard or an ordinary blog category.
+
+## 4. Activity 1: Daily Mood Check-in
+
+URL: `/mind-and-wellness/mood-check-in/`
+
+Allow visitors to select their current mood.
+
+Available mood options:
+
+- Happy
+- Sad
+- Anxious
+- Stressed
+- Calm
+- Tired
+- Overwhelmed
+- Motivated
+
+After selecting a mood:
+
+- Display a relevant supportive message.
+- Show 2–3 simple reflection questions.
+- Suggest a few appropriate everyday wellness activities.
+- Allow visitors to write an optional personal reflection.
+
+Include a simple mood history view so visitors can review their previous check-ins.
+
+Save entries locally in the visitor's browser. Do not require registration or login.
+
+Important: This is a self-reflection activity, not a mental health assessment or diagnostic tool.
+
+## 5. Activity 2: Mental Health Knowledge Quiz
+
+URL: `/mind-and-wellness/mental-health-quiz/`
+
+Create an interactive multiple-choice quiz.
+
+Requirements:
+
+- Display 5–10 questions per quiz.
+- Include multiple answer options.
+- Show immediate feedback after each answer.
+- Explain why an answer is correct or incorrect.
+- Display a final score.
+- Show the correct answers at the end.
+- Allow visitors to restart the quiz.
+
+Include different quiz topics, such as:
+
+- Mental Health Basics
+- Mental Health Awareness
+- Mental Health Myths
+- Emotional Well-Being
+- Mental Health in Daily Life
+
+Create a question bank so different questions can appear in subsequent attempts.
+
+All questions and explanations must be factually accurate and based on reliable sources.
+
+## 6. Activity 3: Guided Breathing
+
+URL: `/mind-and-wellness/breathing-exercise/`
+
+Create an interactive breathing exercise experience.
+
+Features:
+
+- Large animated breathing circle.
+- Expand and contract animation.
+- Clear breathing instructions.
+- Inhale, exhale, and optional gentle pause indicators.
+- Start, pause, resume, and restart controls.
+- Session timer.
+- Optional background sound with mute control.
+
+Provide a few gentle breathing patterns, such as simple slow breathing.
+
+Keep the experience calming and distraction-free.
+
+Do not imply that breathing exercises treat or cure mental health conditions. Allow users to stop whenever they feel uncomfortable.
+
+## 7. Activity 4: Gratitude Journal
+
+URL: `/mind-and-wellness/gratitude-journal/`
+
+Create a simple digital gratitude journal.
+
+Features:
+
+- Allow visitors to write three things they appreciate.
+- Include optional daily reflection prompts.
+- Provide a save entry button.
+- Display previous journal entries.
+- Allow users to edit or delete their own entries.
+- Show a calendar or chronological journal history.
+
+Store journal entries locally in the browser.
+
+Do not require account creation.
+
+Make it private by default and clearly explain that entries are stored on the visitor's device.
+
+## 8. Activity 5: Daily Wellness Challenge
+
+URL: `/mind-and-wellness/daily-challenge/`
+
+Create a daily challenge system.
+
+Display one featured challenge each day.
+
+Example challenges:
+
+- Take a 10-minute walk.
+- Spend five minutes away from screens.
+- Contact a friend or family member.
+- Write down something positive about your day.
+- Appreciate someone.
+- Spend some time outdoors.
+- Take a short break and relax.
+
+Features:
+
+- Daily challenge card.
+- Challenge instructions.
+- Mark as completed button.
+- Completion history.
+- Simple daily streak counter.
+- New challenge each day.
+
+Use a predefined database of original challenges rather than random or repetitive content.
+
+Do not pressure visitors to maintain streaks or suggest that missing a day is a failure.
+
+## 9. Activity 6: Mental Health Myth vs Fact
+
+URL: `/mind-and-wellness/myth-vs-fact/`
+
+Create an interactive educational guessing game.
+
+Display one statement at a time.
+
+Visitors must select:
+
+- Myth
+- Fact
+
+After selecting an answer:
+
+- Reveal the correct answer.
+- Explain the reasoning.
+- Provide a credible reference where appropriate.
+- Display a Next Question button.
+
+Include a question bank containing different mental health awareness topics.
+
+At the end, display:
+
+- Total questions answered.
+- Correct answers.
+- Final score.
+- Option to play again.
+
+Make the experience engaging and educational.
+
+## 10. Activity 7: Mental Health Word Search
+
+URL: `/mind-and-wellness/word-search/`
+
+Create a fully interactive word search puzzle.
+
+Requirements:
+
+- Display a responsive letter grid.
+- Allow visitors to select letters using mouse or touch.
+- Include a list of hidden words.
+- Highlight correctly discovered words.
+- Display completion progress.
+- Show a completion message when all words are found.
+- Provide a new puzzle button.
+
+Use mental health awareness-related vocabulary, including:
+
+- Empathy
+- Support
+- Kindness
+- Awareness
+- Wellness
+- Respect
+- Hope
+- Balance
+- Mindfulness
+- Resilience
+
+Generate valid puzzles with words placed horizontally, vertically, and diagonally.
+
+Ensure the puzzle works properly on mobile and desktop.
+
+## 11. Shared Design Requirements
+
+All activities must use a consistent design system matching the main website.
+
+Use:
+
+- Clean white or light backgrounds.
+- Soft blue and teal accents.
+- Friendly typography.
+- Rounded activity cards.
+- Smooth but subtle animations.
+- Clear progress indicators.
+- Accessible buttons and controls.
+- Responsive mobile layouts.
+
+Each activity should feel like a polished standalone experience while maintaining the website's branding.
+
+Avoid excessive animations, unnecessary gradients, distracting popups, and complicated interfaces.
+
+## 12. Technical Requirements
+
+- Use Next.js App Router and TypeScript.
+- Build reusable interactive components.
+- Keep activity data separate from UI components.
+- Use localStorage for mood history, journal entries, completed challenges, and preferences.
+- Do not require a database or user authentication for the initial version.
+- Ensure activities work without external APIs.
+- Add appropriate loading and empty states.
+- Handle invalid or missing local data gracefully.
+- Ensure all buttons and interactions work correctly.
+- Support keyboard navigation wherever applicable.
+- Optimize performance and mobile responsiveness.
+
+Do not collect sensitive personal information unnecessarily.
+
+## 13. SEO Requirements
+
+Create unique SEO titles and descriptions for the main activity landing page and individual activities.
+
+Use descriptive headings and natural language.
+
+Add appropriate internal links between activities and relevant educational articles.
+
+Do not create thin or repetitive pages just to target keyword variations.
+
+Make the activity landing page useful even for visitors who do not participate in any activity.
+
+## 14. Development Instructions
+
+Build this feature as a separate development phase.
+
+Before implementation:
+
+1. Inspect the existing project architecture.
+2. Review the current navigation and design system.
+3. Identify the appropriate routes and reusable components.
+4. Plan local storage structures.
+5. Implement the main Mind & Wellness landing page.
+6. Implement each activity individually.
+7. Test all interactions on desktop and mobile.
+8. Verify that local data persists correctly after refreshing the page.
+
+Do not modify unrelated existing website functionality.
+
+At the end, report completed activities, created files, tested functionality, and remaining issues.
+
+
+# 19. Important SEO and Content Restrictions
+
+The following restrictions must be followed throughout development:
+
+- Do not create thin pages just to target keyword variations.
+- Do not stuff keywords into headings.
+- Do not create duplicate articles with slightly different titles.
+- Do not invent medical statistics.
+- Do not fabricate sources or citations.
+- Do not invent author credentials.
+- Do not use fake reviews or testimonials.
+- Do not publish unsupported medical advice.
+- Do not use misleading medical imagery.
+- Do not claim medical expertise without verification.
+- Do not make the site look like an automatic article-generation platform.
+
+Focus on information quality, topical organization, user experience, and genuine usefulness.
+
+---
+
+# 20. Final Development Instructions
+
+Start with PHASE 1 only.
+
+Before writing code, inspect the existing repository and understand its current structure.
+
+Do not skip planning.
+
+Do not implement future phases prematurely.
+
+At the end of each phase, provide:
+
+1. What was completed.
+2. Which files were created or modified.
+3. What functionality is working.
+4. What was tested.
+5. Any remaining issues.
+6. The next phase's implementation plan.
+
+Wait for my approval before moving to the next phase.
+
+If you find an architectural issue, explain it before making a major change.
+
+The final result must be a complete, professional, fast, responsive, SEO-focused Mental Health Awareness Information Platform that provides genuine educational value to visitors, particularly in the United States.
+
+**Begin with PHASE 1: Project Planning and Architecture.**

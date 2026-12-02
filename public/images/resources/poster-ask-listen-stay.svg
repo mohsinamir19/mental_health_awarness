@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100" width="850" height="1100" role="img" aria-labelledby="t d">
+<title id="t">Ask. Listen. Stay.</title>
+<desc id="d">Awareness poster with three steps for supporting someone: ask, listen, stay in touch. Includes 988 information.</desc>
+<rect width="850" height="1100" fill="#fbf9f5"/>
+<path d="M0 760 C180 700 330 800 500 740 C650 690 760 730 850 700 L850 1100 L0 1100 Z" fill="#e3eeec"/>
+<path d="M0 840 C200 790 360 880 540 830 C680 795 780 820 850 800 L850 1100 L0 1100 Z" fill="#1d5c63" opacity="0.14"/>
+<circle cx="690" cy="170" r="70" fill="#e9a66b"/>
+<circle cx="690" cy="170" r="92" fill="none" stroke="#e9a66b" stroke-width="3" opacity="0.6"/>
+<text x="60" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#1d5c63" text-anchor="start"><tspan x="60" dy="0">Ask. Listen.</tspan><tspan x="60" dy="78">Stay.</tspan></text>
+<rect x="60" y="444" width="120" height="8" rx="4" fill="#e9a66b"/>
+<text x="60" y="518" font-family="'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="32" font-weight="400" fill="#1f2a2e" text-anchor="start"><tspan x="60" dy="0">Ask how they are really doing.</tspan><tspan x="60" dy="46">Listen without rushing to fix.</tspan><tspan x="60" dy="46">Stay in touch and check in again.</tspan></text>
+
+<text x="60" y="90" font-family="'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1d5c63" text-anchor="start"><tspan x="60" dy="0">SUPPORT SOMEONE</tspan></text>
+<rect x="60" y="920" width="730" height="130" rx="14" fill="#1d5c63"/>
+<text x="425" y="968" font-family="'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle"><tspan x="425" dy="0">Need support now?</tspan><tspan x="425" dy="36">Call or text 988 (US). Free, confidential, 24/7.</tspan><tspan x="425" dy="36">If there is immediate danger, call 911.</tspan></text>
+</svg>
